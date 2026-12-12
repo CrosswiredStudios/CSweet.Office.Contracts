@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <PackageId>CSweet.Office.Contracts</PackageId>
-    <Version>0.15.0</Version>
+    <Version>0.15.1</Version>
     <PackageVersion Condition="'$(CSweetOfficeContractsPackageVersion)' != ''">$(CSweetOfficeContractsPackageVersion)</PackageVersion>
     <Authors>C-Sweet</Authors>
     <Company>C-Sweet</Company>
@@ -19,7 +19,7 @@
     <PackageReference Include="Google.Protobuf" Version="3.35.1" />
     <PackageReference Include="Grpc.Core.Api" Version="2.83.0" />
     <PackageReference Include="Grpc.Tools" Version="2.83.0" PrivateAssets="All" />
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.102" PrivateAssets="All" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.401" PrivateAssets="All" />
   </ItemGroup>
   <ItemGroup>
     <Protobuf Include="ControlPlane\office_control.proto" GrpcServices="Both" />

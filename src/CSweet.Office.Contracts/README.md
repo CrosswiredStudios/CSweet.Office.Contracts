@@ -1,5 +1,9 @@
 # C-Sweet Office Contracts
 
+## Version 0.15.1
+
+Updates the private Source Link build dependency and Microsoft.Build.Tasks.Git to 10.0.401 for GHSA-23fw-v26w-5fgq. The wire format and public API are unchanged.
+
 ## Version 0.15.0
 
 Adds the public Office linking request, matching code and encrypted enrollment grant. Existing claim and assisted installation messages remain compatible.
